@@ -1,6 +1,6 @@
 # 👋 Olá, sou o Gabriel!
 
-Sou professor, desenvolvedor e mestrando, com formação em Geografia e Análise e Desenvolvimento de Sistemas. Uso **Python** para desenvolver aplicações web com **Django** e automatizar tarefas de geoprocessamento no **QGIS**.
+Sou professor, desenvolvedor e mestrando, com formação em Geografia e Análise e Desenvolvimento de Sistemas. Uso **Python**, **PostGIS**, **JavaScript** e **Geoserver** para desenvolver aplicações web e automatizar tarefas de geoprocessamento no **QGIS**.
 
 [![LinkedIn de Gabriel](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabriel-almeida-174358217/)
 
