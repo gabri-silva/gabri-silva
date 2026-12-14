@@ -17,6 +17,3 @@ Sou professor, desenvolvedor e mestrando, com formação em Geografia e Análise
 ## 📚 O que estou estudando
 
 - **Geotecnologias** — no mestrado, comparo mapas de diferentes anos para entender como a expansão da silvicultura mudou o uso da terra na região de Araguaína.
-- **Engenharia de software** — estudo padrões de projeto e testes automatizados de APIs.
-- **PostgreSQL** — analiso planos de execução para entender como os índices afetam o desempenho das consultas.
-- **Gestão de serviços de TI** — modelo em BPMN o fluxo de atendimento de chamados técnicos.
