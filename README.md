@@ -13,6 +13,9 @@ Sou professor, desenvolvedor e mestrando, com formação em Geografia e Análise
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-527A22?style=for-the-badge&logo=qgis&logoColor=white)
 ![PyQGIS](https://img.shields.io/badge/PyQGIS-246C65?style=for-the-badge&logo=python&logoColor=white)
+![GeoServer](https://img.shields.io/badge/GeoServer-1976A3?style=for-the-badge)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Google Earth Engine (GEE)](https://img.shields.io/badge/Google%20Earth%20Engine%20%28GEE%29-287044?style=for-the-badge&logo=googleearth&logoColor=white)
 
 ## 📚 O que estou estudando
 
