@@ -16,7 +16,3 @@ Sou professor, desenvolvedor e mestrando, com formação em Geografia e Análise
 ![GeoServer](https://img.shields.io/badge/GeoServer-1976A3?style=for-the-badge)
 ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Google Earth Engine (GEE)](https://img.shields.io/badge/Google%20Earth%20Engine%20%28GEE%29-287044?style=for-the-badge&logo=googleearth&logoColor=white)
-
-## 📚 O que estou estudando
-
-- **Geotecnologias** — no mestrado, comparo mapas de diferentes anos para entender como a expansão da silvicultura mudou o uso da terra na região de Araguaína.
